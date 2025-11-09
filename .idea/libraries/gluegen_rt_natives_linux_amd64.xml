@@ -1,0 +1,15 @@
+<component name="libraryTable">
+  <library name="gluegen-rt-natives-linux-amd64">
+    <CLASSES>
+      <root url="jar:///mnt/storage/Downloads/Jogl-2.6.0/gluegen-rt-natives-linux-amd64.jar!/" />
+      <root url="jar:///mnt/storage/Downloads/Jogl-2.6.0/gluegen-rt.jar!/" />
+      <root url="jar:///mnt/storage/Downloads/Jogl-2.6.0/jogl-all-natives-linux-amd64.jar!/" />
+      <root url="jar:///mnt/storage/Downloads/Jogl-2.6.0/jogl-all.jar!/" />
+      <root url="file://$PROJECT_DIR$" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="file://$PROJECT_DIR$/src" />
+    </SOURCES>
+  </library>
+</component>
